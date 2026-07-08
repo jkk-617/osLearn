@@ -1,0 +1,6 @@
+[submodule "LiteOS"]
+	path = LiteOS
+	url = git@gitee.com:LiteOS/LiteOS.git
+[submodule "kernel_liteos_a_note"]
+	path = kernel_liteos_a_note
+	url = https://github.com/kuangyufei/kernel_liteos_a_note.git
